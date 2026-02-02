@@ -10,7 +10,8 @@ export async function GET() {
       select: { category: true },
     });
 
-    const categoryNames = categories.map((c) => c.category).sort();
+    // Fix: Explicitly type the map parameter to resolve TS7006 error
+    const categoryNames = categories.map((c: { category: string }) => c.category).sort();
 
     return NextResponse.json({ categories: categoryNames });
   } catch (error) {
