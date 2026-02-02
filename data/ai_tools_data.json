@@ -1,0 +1,1490 @@
+[
+  {
+    "name": "Open Interpreter",
+    "url": "https://github.com/KillianLucas/open-interpreter",
+    "description": "OpenAI's Code Interpreter in your terminal, running locally.",
+    "category": "Design",
+    "tags": [
+      "Premium",
+      "Popular"
+    ]
+  },
+  {
+    "name": "GradGPT",
+    "url": "https://www.gradgpt.com/",
+    "description": "AI tools to simplify college applications. Review applications, draft essays, find universities and ",
+    "category": "Content Creation",
+    "tags": [
+      "New"
+    ]
+  },
+  {
+    "name": "PlantPhotoAI",
+    "url": "https://www.plantphotoai.com/",
+    "description": "free AI-generated plant images",
+    "category": "Content Creation",
+    "tags": [
+      "Free",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Continue",
+    "url": "https://www.continue.dev/",
+    "description": "Open-source AI code assistant. Connect any model and any context to create custom autocomplete and c",
+    "category": "Productized Services",
+    "tags": [
+      "Free",
+      "Featured",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Scribbl",
+    "url": "https://www.scribbl.co",
+    "description": "AI Meeting Notes",
+    "category": "Productivity",
+    "tags": [
+      "Premium",
+      "Popular"
+    ]
+  },
+  {
+    "name": "AI Photo Forge",
+    "url": "https://aiphotoforge.com/",
+    "description": "A Telegram bot to generate AI pictures of you.",
+    "category": "Developer Tools",
+    "tags": [
+      "New"
+    ]
+  },
+  {
+    "name": "Cosmos",
+    "url": "https://meetcosmos.com/",
+    "description": "Use AI locally and offline to search your media files by their content, find similar images or video",
+    "category": "Customer Support",
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "name": "Human Generator",
+    "url": "https://generated.photos/human-generator/",
+    "description": "Create hyperrealistic full-body photos of people in real time.",
+    "category": "Analytics",
+    "tags": [
+      "Popular",
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "Top AI Directories",
+    "url": "https://github.com/best-of-ai/ai-directories",
+    "description": "An awesome list of best top AI directories to submit your ai tools",
+    "category": "Social Media",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "Startups - @builtwithgenai",
+    "url": "https://airtable.com/shr6nfE9FOHp17IjG/tblL3ekHZfkm3p6YT",
+    "description": "An Airtable list by [@builtwithgenai](https://twitter.com/builtwithgenai).",
+    "category": "SEO",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "Stable Diffusion Models",
+    "url": "https://rentry.org/sdmodels",
+    "description": "A comprehensive list of Stable Diffusion checkpoints on rentry.org.",
+    "category": "Mac",
+    "tags": [
+      "Featured",
+      "New",
+      "Featured"
+    ]
+  },
+  {
+    "name": "RapidTextAI",
+    "url": "https://app.rapidtextai.com/",
+    "description": "Write Advance Articles using Multiple AI Models like GPT4, Gemini, Deepseek and grok.",
+    "category": "Blogging",
+    "tags": [
+      "Free",
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "AI Poem Generator",
+    "url": "https://www.aipoemgenerator.org",
+    "description": "AI Poem Generator writes a beautiful rhyming poem for you on any subject, given a text prompt.",
+    "category": "Productized Services",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "OpenDevin",
+    "url": "https://github.com/OpenDevin/OpenDevin",
+    "description": "An autonomous agent designed to navigate the complexities of software engineering. #opensource",
+    "category": "Education",
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "name": "Nudge AI",
+    "url": "https://getnudgeai.com/",
+    "description": "Ambient AI Scribe for Healthcare",
+    "category": "Customer Support",
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "name": "D-ID",
+    "url": "https://www.d-id.com/",
+    "description": "Create and interact with talking avatars at the touch of a button.",
+    "category": "SEO",
+    "tags": [
+      "Featured",
+      "New",
+      "New"
+    ]
+  },
+  {
+    "name": "Microsoft Designer",
+    "url": "https://designer.microsoft.com/",
+    "description": "Stunning designs in a flash.",
+    "category": "Website Builders",
+    "tags": [
+      "Popular",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Beatoven.ai",
+    "url": "https://www.beatoven.ai",
+    "description": "[Review](https://theresanai.com/beatoven-ai) - AI-driven music generation focused on evoking specifi",
+    "category": "Video",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "n8n",
+    "url": "https://n8n.io/",
+    "description": "A workflow automation platform that combines AI capabilities with business process automation.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "GPT Tracker",
+    "url": "https://gptstracker.com/",
+    "description": "Discover 1000+ GPTs & AI Tools.",
+    "category": "Analytics",
+    "tags": [
+      "New",
+      "Featured",
+      "New"
+    ]
+  },
+  {
+    "name": "PyGPT",
+    "url": "https://pygpt.net/",
+    "description": "Personal desktop AI assistant with chat, vision, agents, image generation, tools and commands, voice",
+    "category": "Email",
+    "tags": [
+      "Free",
+      "Free"
+    ]
+  },
+  {
+    "name": "Awesome ChatGPT",
+    "url": "https://github.com/sindresorhus/awesome-chatgpt",
+    "description": "Another awesome list for ChatGPT.",
+    "category": "No Code",
+    "tags": [
+      "Free",
+      "Featured",
+      "Deal"
+    ]
+  },
+  {
+    "name": "The Generative AI Landscape",
+    "url": "https://github.com/ai-collection/ai-collection",
+    "description": "A Collection of Awesome Generative AI Applications.",
+    "category": "Chatbots",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "Avatar AI",
+    "url": "https://avatarai.me/",
+    "description": "Create your own AI-generated avatars.",
+    "category": "Marketing",
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "name": "ChatSonic",
+    "url": "https://writesonic.com/chat",
+    "description": "*[reviews](https://altern.ai/product/chatsonic)* - An AI-powered assistant that enables text and ima",
+    "category": "Blogging",
+    "tags": [
+      "Featured",
+      "Popular"
+    ]
+  },
+  {
+    "name": "AI Poem Generator",
+    "url": "https://aipoemgenerator.cc/",
+    "description": "Create stunning poems with the help of artificial intelligence, tailored to your themes and ideas.",
+    "category": "Email",
+    "tags": [
+      "Deal",
+      "Premium",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Ready to Send",
+    "url": "https://getreadytosend.com/",
+    "description": "Auto-generated draft email replies for Gmail.",
+    "category": "Analytics",
+    "tags": [
+      "Deal",
+      "Deal"
+    ]
+  },
+  {
+    "name": "Gopher",
+    "url": "https://www.deepmind.com/blog/language-modelling-at-scale-gopher-ethical-considerations-and-retrieval",
+    "description": "Gopher by DeepMind is a 280 billion parameter language model.",
+    "category": "Website Builders",
+    "tags": [
+      "New"
+    ]
+  },
+  {
+    "name": "PressPulse AI",
+    "url": "https://www.presspulse.ai/",
+    "description": "Get personalized media coverage leads every morning.",
+    "category": "Developer APIs",
+    "tags": [
+      "New",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Roadmap",
+    "url": "https://github.com/mrdbourke/machine-learning-roadmap",
+    "description": "A roadmap connecting many of the most important concepts in machine learning, how to learn them, and",
+    "category": "Marketing",
+    "tags": [
+      "Free",
+      "Free",
+      "Free"
+    ]
+  },
+  {
+    "name": "SlidesWizard",
+    "url": "https://slideswizard.io",
+    "description": "Create Presentations 10x faster. Generate PowerPoint and Google Slides presentations about any topic",
+    "category": "Customer Support",
+    "tags": [
+      "Premium",
+      "New"
+    ]
+  },
+  {
+    "name": "Maxim AI",
+    "url": "https://www.getmaxim.ai/",
+    "description": "A generative AI evaluation and observability platform, empowering modern AI teams to ship products w",
+    "category": "Design",
+    "tags": [
+      "New"
+    ]
+  },
+  {
+    "name": "GPT Pilot",
+    "url": "https://github.com/Pythagora-io/gpt-pilot",
+    "description": "Dev tool that writes scalable apps from scratch while the developer oversees the implementation.",
+    "category": "Productized Services",
+    "tags": [
+      "Popular",
+      "Premium"
+    ]
+  },
+  {
+    "name": "RepublicLabs.AI",
+    "url": "https://republiclabs.ai/",
+    "description": "multi-model simultaneous generation from a single prompt, fully unrestricted and packed with the lat",
+    "category": "Blogging",
+    "tags": [
+      "Premium",
+      "Featured",
+      "Deal"
+    ]
+  },
+  {
+    "name": "GPTRouter",
+    "url": "https://gpt-router.writesonic.com/",
+    "description": "An open source LLM API Gateway that offers a universal API for 30+ LLMs, vision, and image models.",
+    "category": "Building Products",
+    "tags": [
+      "Free",
+      "Popular",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Dittto.ai",
+    "url": "https://dittto.ai",
+    "description": "Fix your hero copy with an AI trained on top SaaS websites.",
+    "category": "Customer Support",
+    "tags": [
+      "Premium"
+    ]
+  },
+  {
+    "name": "OpenAI Downtime Monitor",
+    "url": "https://status.portkey.ai/",
+    "description": "Free tool that tracks API uptime and latencies for various OpenAI models and other LLM providers.",
+    "category": "Productivity",
+    "tags": [
+      "Deal",
+      "Deal",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Based AI",
+    "url": "https://www.basedlabs.ai/",
+    "description": "AI Intuitive Interface for Video creating",
+    "category": "Developer APIs",
+    "tags": [
+      "Premium"
+    ]
+  },
+  {
+    "name": "CodeRabbit",
+    "url": "https://coderabbit.ai/",
+    "description": "An AI-powered code review tool that helps developers improve code quality and productivity.",
+    "category": "Content Creation",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "Tiledesk",
+    "url": "https://tiledesk.com/",
+    "description": "*[reviews](https://altern.ai/product/tiledesk)* - Open-source LLM-enabled no-code chatbot developmen",
+    "category": "Feedback Tools",
+    "tags": [
+      "Premium",
+      "Deal"
+    ]
+  },
+  {
+    "name": "Infinity AI",
+    "url": "https://infinity.ai/",
+    "description": "Infinity is a video foundation model that allows you to craft your characters and then bring them to",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Deal",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Qurate",
+    "url": "https://qurate.appcradle.net/",
+    "description": "AI Quote Companion, which can help in finding relavant quotes according to the context.",
+    "category": "Blogging",
+    "tags": [
+      "Free",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Zenmic.com",
+    "url": "https://zenmic.com",
+    "description": "An app to generate podcast eposode ( script + Audio ) using AI.",
+    "category": "Building Products",
+    "tags": [
+      "Popular",
+      "Premium",
+      "New"
+    ]
+  },
+  {
+    "name": "Unsloth",
+    "url": "https://unsloth.ai",
+    "description": "A Python library for fine-tuning LLMs [#opensource](https://github.com/unslothai/unsloth).",
+    "category": "Video",
+    "tags": [
+      "Featured",
+      "Deal"
+    ]
+  },
+  {
+    "name": "PR-Agent",
+    "url": "https://github.com/Codium-ai/pr-agent",
+    "description": "AI-powered tool for automated PR analysis, feedback, suggestions, and more.",
+    "category": "Website Builders",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "Harmonai",
+    "url": "https://www.harmonai.org/",
+    "description": "We are a community-driven organization releasing open-source generative audio tools to make music pr",
+    "category": "Email",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "privateGPT",
+    "url": "https://github.com/imartinez/privateGPT",
+    "description": "Ask questions to your documents without an internet connection, using the power of LLMs.",
+    "category": "Marketing",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "HyperWrite",
+    "url": "https://hyperwriteai.com/",
+    "description": "HyperWrite helps you write with confidence and get your work done faster from idea to final draft.",
+    "category": "Video",
+    "tags": [
+      "Premium"
+    ]
+  },
+  {
+    "name": "Soundraw",
+    "url": "https://soundraw.io/",
+    "description": "Create your beats with the power of AI.",
+    "category": "Mac",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "Podify.io",
+    "url": "https://podify.io",
+    "description": "Leverage AI and community to grow on LinkedIn",
+    "category": "Writing",
+    "tags": [
+      "Premium",
+      "Featured"
+    ]
+  },
+  {
+    "name": "DeepL Write",
+    "url": "https://www.deepl.com/write",
+    "description": "AI writing tool that improves written communication.",
+    "category": "Productivity",
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "name": "Hugging Face Diffusion Models Course",
+    "url": "https://github.com/huggingface/diffusion-models-class",
+    "description": "Python materials for the online course on diffusion models by [@huggingface](https://github.com/hugg",
+    "category": "Social Media",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "Robert Miles AI Safety",
+    "url": "https://www.youtube.com/@RobertMilesAI",
+    "description": "Youtube channel about AI safety",
+    "category": "Customer Support",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "Sauna",
+    "url": "https://www.sauna.ai",
+    "description": "An AI assistant built for compounding context. It learns your taste, detects hidden patterns, augmen",
+    "category": "Video",
+    "tags": [
+      "Featured",
+      "Featured",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Suno AI",
+    "url": "https://www.suno.ai/",
+    "description": "Anyone can make great music. No instrument needed, just imagination. From your mind to music.",
+    "category": "Design",
+    "tags": [
+      "Popular",
+      "Free",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Awesome ChatGPT Prompts",
+    "url": "https://github.com/f/awesome-chatgpt-prompts",
+    "description": "A collection of prompt examples to be used with the ChatGPT model.",
+    "category": "Video",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "Prompt Engineering for Vision Models",
+    "url": "https://www.deeplearning.ai/short-courses/prompt-engineering-for-vision-models/",
+    "description": "A free DeepLearning.AI short course on how to prompt computer vision models with natural language, b",
+    "category": "Content Creation",
+    "tags": [
+      "Premium"
+    ]
+  },
+  {
+    "name": "Mem",
+    "url": "https://mem.ai/",
+    "description": "Mem is the world's first AI-powered workspace that's personalized to you. Amplify your creativity, a",
+    "category": "Marketing",
+    "tags": [
+      "New",
+      "Deal"
+    ]
+  },
+  {
+    "name": "GPT Engineer",
+    "url": "https://github.com/AntonOsika/gpt-engineer",
+    "description": "Specify what you want it to build, the AI asks for clarification, and then builds it.",
+    "category": "Website Builders",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "Phygital",
+    "url": "https://app.phygital.plus/",
+    "description": "Built-in templates for generating or editing any pictures. Moreover, you can create your own design.",
+    "category": "Analytics",
+    "tags": [
+      "Deal",
+      "Featured"
+    ]
+  },
+  {
+    "name": "GPTLocalhost",
+    "url": "https://gptlocalhost.com/demo/",
+    "description": "A local Word Add-in for you to use local LLM servers in Microsoft Word. Alternative to \"Copilot in W",
+    "category": "Chatbots",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "aiPDF",
+    "url": "https://aipdf.ai",
+    "description": "The most advanced AI document assistant",
+    "category": "Sales",
+    "tags": [
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "This Image Does Not Exist",
+    "url": "https://thisimagedoesnotexist.com/",
+    "description": "Test your ability to tell if an image is human or computer generated.",
+    "category": "Chatbots",
+    "tags": [
+      "Deal",
+      "Deal"
+    ]
+  },
+  {
+    "name": "gpt4all",
+    "url": "https://github.com/nomic-ai/gpt4all",
+    "description": "A chatbot trained on a massive collection of clean assistant data including code, stories, and dialo",
+    "category": "Chatbots",
+    "tags": [
+      "Popular",
+      "Premium",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Sebastian Thrun\u2019s Introduction To Machine Learning",
+    "url": "https://www.udacity.com/course/intro-to-machine-learning--ud120",
+    "description": "robust introduction to the subject and also the foundation for a Data Analyst \u201cnanodegree\u201d certifica",
+    "category": "Marketing",
+    "tags": [
+      "Free",
+      "Popular",
+      "Popular"
+    ]
+  },
+  {
+    "name": "KREA",
+    "url": "https://www.krea.ai/",
+    "description": "Explore millions of AI-generated images and create collections of prompts. Featuring Stable Diffusio",
+    "category": "Blogging",
+    "tags": [
+      "New",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Lovo.ai",
+    "url": "https://www.lovo.ai/",
+    "description": "[Review](https://theresanai.com/lovo-ai) - A compelling choice for creative professionals, especiall",
+    "category": "Customer Support",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "Build a Website with ChatGPT",
+    "url": "https://www.manning.com/books/build-a-website-with-chatgpt",
+    "description": "A web development beginner's guide to zero-coding web development using generative AI.",
+    "category": "Chatbots",
+    "tags": [
+      "Featured",
+      "Popular",
+      "Deal"
+    ]
+  },
+  {
+    "name": "Kite",
+    "url": "https://www.kite.com/",
+    "description": "Kite adds AI powered code completions to your code editor, giving developers superpowers. [Farewell ",
+    "category": "Social Media",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "DreamStudio",
+    "url": "https://beta.dreamstudio.ai/",
+    "description": "DreamStudio is an easy-to-use interface for creating images using the Stable Diffusion image generat",
+    "category": "Developer Tools",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "Stable Horde",
+    "url": "https://stablehorde.net/",
+    "description": "A crowdsourced distributed cluster of Stable Diffusion workers.",
+    "category": "Website Builders",
+    "tags": [
+      "New"
+    ]
+  },
+  {
+    "name": "VectorArt.ai",
+    "url": "https://vectorart.ai/",
+    "description": "Create vector images with AI.",
+    "category": "Sales",
+    "tags": [
+      "Premium",
+      "Deal"
+    ]
+  },
+  {
+    "name": "Shy Editor",
+    "url": "https://www.shyeditor.com",
+    "description": "A modern AI-assisted writing environment for all types of prose.",
+    "category": "Social Media",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "Agenta",
+    "url": "https://agenta.ai/",
+    "description": "Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluat",
+    "category": "Blogging",
+    "tags": [
+      "Premium",
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "Callstack.ai PR Reviewer",
+    "url": "https://callstack.ai/pr-reviewer",
+    "description": "Automated Code Reviews: Find Bugs, Fix Security Issues, and Speed Up Performance.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Featured",
+      "New"
+    ]
+  },
+  {
+    "name": "coursera-deep-learning-specialization",
+    "url": "https://github.com/pratham5368/coursera-deep-learning-specialization",
+    "description": "Notes, programming assignments and quizzes from all courses within the Coursera Deep Learning specia",
+    "category": "Writing",
+    "tags": [
+      "Popular",
+      "Premium"
+    ]
+  },
+  {
+    "name": "AI-Flow",
+    "url": "https://ai-flow.net/",
+    "description": "Connect multiple AI models easily.",
+    "category": "Analytics",
+    "tags": [
+      "Free",
+      "New",
+      "New"
+    ]
+  },
+  {
+    "name": "Sisif",
+    "url": "https://sisif.ai/",
+    "description": "AI Video Generator: Turn Text into Stunning Videos in Seconds",
+    "category": "Productivity",
+    "tags": [
+      "New"
+    ]
+  },
+  {
+    "name": "Magic Potion",
+    "url": "https://www.magicpotion.app",
+    "description": "Visual AI Prompt Editor",
+    "category": "Developer APIs",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "Chatbot UI",
+    "url": "https://www.chatbotui.com/",
+    "description": "An open source ChatGPT UI. [Source code](https://github.com/mckaywrigley/chatbot-ui).",
+    "category": "iOS",
+    "tags": [
+      "Premium",
+      "Premium",
+      "Featured"
+    ]
+  },
+  {
+    "name": "SinglebaseCloud",
+    "url": "https://singlebase.cloud",
+    "description": "AI-powered backend platform with Vector DB, DocumentDB, Auth, and more to speed up app development.",
+    "category": "Social Media",
+    "tags": [
+      "Free",
+      "Free",
+      "Premium"
+    ]
+  },
+  {
+    "name": "OPT",
+    "url": "https://huggingface.co/facebook/opt-350m",
+    "description": "Open Pretrained Transformers (OPT) by Facebook is a suite of decoder-only pre-trained transformers. ",
+    "category": "Education",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "Luthor",
+    "url": "https://luthor.ai/",
+    "description": "Programmatic content marketing at scale",
+    "category": "Education",
+    "tags": [
+      "Deal",
+      "Popular",
+      "New"
+    ]
+  },
+  {
+    "name": "Copilot",
+    "url": "https://copilot.microsoft.com/",
+    "description": "An everyday AI companion by Microsoft.",
+    "category": "Blogging",
+    "tags": [
+      "Premium"
+    ]
+  },
+  {
+    "name": "NotebookLM",
+    "url": "https://notebooklm.google.com/",
+    "description": "AI Chat on your own document, link and text resources.",
+    "category": "Building Products",
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "name": "Tools and Resources for AI Art",
+    "url": "https://pharmapsychotic.com/tools.html",
+    "description": "A large list of Google Colab notebooks for generative AI, by [@pharmapsychotic](https://twitter.com/",
+    "category": "Feedback Tools",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "AIVA",
+    "url": "https://www.aiva.ai/",
+    "description": "AI-based music generation assistant. Choose from 250+ styles.",
+    "category": "Feedback Tools",
+    "tags": [
+      "Free",
+      "Premium"
+    ]
+  },
+  {
+    "name": "Rosie",
+    "url": "https://heyrosie.com/",
+    "description": "AI Phone Answering Service",
+    "category": "Marketing",
+    "tags": [
+      "Popular",
+      "Free",
+      "Premium"
+    ]
+  },
+  {
+    "name": "AnkiDecks AI",
+    "url": "https://anki-decks.com",
+    "description": "Create Flashcards 10x faster. Generate Anki Flashcards from any File or Text with AI.",
+    "category": "Education",
+    "tags": [
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "DeepSeek",
+    "url": "https://www.deepseek.com/",
+    "description": "Cutting-edge LLMs for enterprise, consumer, and scientific applications. #opensource",
+    "category": "Email",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "Seede.ai",
+    "url": "https://seede.ai/",
+    "description": "Create a stunning poster in just 1 minute with Seede.",
+    "category": "Social Media",
+    "tags": [
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "Hyperbrowser",
+    "url": "https://hyperbrowser.ai/",
+    "description": "Browser infrastructure and automation for AI Agents and Apps with advanced features like proxies, ca",
+    "category": "Marketing",
+    "tags": [
+      "Deal",
+      "New"
+    ]
+  },
+  {
+    "name": "Generative AI: A Creative New World",
+    "url": "https://www.sequoiacap.com/article/generative-ai-a-creative-new-world/",
+    "description": "A comprehensive examination of the generative AI industry, offering a historical perspective and in-",
+    "category": "Email",
+    "tags": [
+      "Popular",
+      "Premium"
+    ]
+  },
+  {
+    "name": "PulsePost",
+    "url": "https://pulsepost.io/",
+    "description": "AI writer that Auto Publishes to your own website",
+    "category": "Design",
+    "tags": [
+      "Deal",
+      "Premium"
+    ]
+  },
+  {
+    "name": "Jasper",
+    "url": "https://www.jasper.ai/",
+    "description": "Create content faster with artificial intelligence.",
+    "category": "Chatbots",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "Picwish",
+    "url": "https://picwish.com/",
+    "description": "Use PicWish AI photo editor to remove background, unblur image, and do more image editing.",
+    "category": "Mac",
+    "tags": [
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "RooCode",
+    "url": "https://github.com/RooCodeInc/Roo-Code",
+    "description": "An AI-powered autonomous coding agent integrated directly into VS Code. [#opensource](https://github",
+    "category": "Sales",
+    "tags": [
+      "Premium"
+    ]
+  },
+  {
+    "name": "Playground",
+    "url": "https://playground.com/",
+    "description": "Playground is a free-to-use online AI image creator. Use it to create art, social media posts, prese",
+    "category": "Content Creation",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "Stable Beluga",
+    "url": "https://huggingface.co/stabilityai/StableBeluga1-Delta",
+    "description": "A finetuned LLamma 65B model",
+    "category": "Sales",
+    "tags": [
+      "Free",
+      "Deal",
+      "Popular"
+    ]
+  },
+  {
+    "name": "AudioCraft",
+    "url": "https://audiocraft.metademolab.com/",
+    "description": "A single-stop code base for generative audio needs, by Meta. Includes MusicGen for music and AudioGe",
+    "category": "Video",
+    "tags": [
+      "Free",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Ragie",
+    "url": "https://www.ragie.ai/",
+    "description": "A fully managed RAG-as-a-Service platform for developers.",
+    "category": "Website Builders",
+    "tags": [
+      "Free",
+      "New",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Compose AI",
+    "url": "https://www.compose.ai/",
+    "description": "Compose AI is a free Chrome extension that cuts your writing time by 40% with AI-powered autocomplet",
+    "category": "iOS",
+    "tags": [
+      "Featured"
+    ]
+  },
+  {
+    "name": "LLaMA",
+    "url": "https://ai.facebook.com/blog/large-language-model-llama-meta-ai/",
+    "description": "A foundational, 65-billion-parameter large language model by Meta. #opensource",
+    "category": "Feedback Tools",
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "name": "StockPhotoAI.net",
+    "url": "https://www.stockphotoai.net/?ref=mahseema-awesome-ai-tools",
+    "description": "Great stock photos, made for you.",
+    "category": "Mac",
+    "tags": [
+      "New",
+      "Popular"
+    ]
+  },
+  {
+    "name": "TopView",
+    "url": "https://www.topview.ai/",
+    "description": "Turn your links or media assets into viral videos in one click.",
+    "category": "SEO",
+    "tags": [
+      "New"
+    ]
+  },
+  {
+    "name": "You.com",
+    "url": "https://you.com/",
+    "description": "A search engine built on AI that provides users with a customized search experience while keeping th",
+    "category": "Feedback Tools",
+    "tags": [
+      "Deal",
+      "Popular",
+      "Free"
+    ]
+  },
+  {
+    "name": "Yomu",
+    "url": "https://www.yomu.ai",
+    "description": "AI writing assistant for students and academics.",
+    "category": "Productivity",
+    "tags": [
+      "New",
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "Artbreeder",
+    "url": "https://www.artbreeder.com/",
+    "description": "Artbreeder is a new type of creative tool that empowers users creativity by making it easier to coll",
+    "category": "Video",
+    "tags": [
+      "Featured",
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "DataLine",
+    "url": "https://dataline.app",
+    "description": "An AI-driven data analysis and visualization tool. [#opensource](https://github.com/RamiAwar/datalin",
+    "category": "Productized Services",
+    "tags": [
+      "Deal",
+      "Free"
+    ]
+  },
+  {
+    "name": "LMQL",
+    "url": "https://lmql.ai/",
+    "description": "LMQL is a query language for large language models.",
+    "category": "Social Media",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "Cleanlab",
+    "url": "https://help.cleanlab.ai/tlm/",
+    "description": "Detect and remediate hallucinations in any LLM application.",
+    "category": "Blogging",
+    "tags": [
+      "New"
+    ]
+  },
+  {
+    "name": "Open WebUI",
+    "url": "https://github.com/open-webui/open-webui",
+    "description": "An extensible, feature-rich, and user-friendly self-hosted AI platform designed to operate entirely ",
+    "category": "Social Media",
+    "tags": [
+      "New",
+      "Deal",
+      "Premium"
+    ]
+  },
+  {
+    "name": "Yarnit",
+    "url": "https://www.yarnit.app/",
+    "description": "Yarnit, a digital storytelling application that uses generative AI to storyboard, research and desig",
+    "category": "Email",
+    "tags": [
+      "New",
+      "Deal",
+      "Free"
+    ]
+  },
+  {
+    "name": "GPTHelp.ai",
+    "url": "https://gpthelp.ai/",
+    "description": "AI customer support chatbot for your website.",
+    "category": "Productized Services",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "Awesome ChatGPT",
+    "url": "https://github.com/humanloop/awesome-chatgpt",
+    "description": "A curated list of awesome tools, demos, docs for ChatGPT and GPT-3, by [@jordn](https://github.com/j",
+    "category": "Video",
+    "tags": [
+      "Featured",
+      "Popular",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Code to Flow",
+    "url": "https://codetoflow.com",
+    "description": "Visualize, Analyze, and Understand Your Code flow. Turn Code into Interactive Flowcharts with AI. Si",
+    "category": "Email",
+    "tags": [
+      "Deal",
+      "New",
+      "Premium"
+    ]
+  },
+  {
+    "name": "Awesome AI Models",
+    "url": "https://github.com/dariubs/awesome-ai-models",
+    "description": "A curated list of top AI models and LLMs",
+    "category": "Website Builders",
+    "tags": [
+      "Premium",
+      "Deal",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Aidbase",
+    "url": "https://www.aidbase.ai",
+    "description": "AI-Powered Support for your SaaS startup.",
+    "category": "SEO",
+    "tags": [
+      "Premium",
+      "Popular",
+      "New"
+    ]
+  },
+  {
+    "name": "Regie.ai",
+    "url": "https://regie.ai",
+    "description": "Automation of prospect research, message personalization, and email analysis.",
+    "category": "Mac",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "quivr",
+    "url": "https://github.com/StanGirard/quivr",
+    "description": "Dump all your files and chat with it using your generative AI second brain using LLMs & embeddings.",
+    "category": "Website Builders",
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "name": "Loudly",
+    "url": "https://www.loudly.com",
+    "description": "[Review](https://theresanai.com/loudly) - Combines AI music generation with a social platform for co",
+    "category": "Analytics",
+    "tags": [
+      "Deal",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Nekton AI",
+    "url": "https://nekton.ai",
+    "description": "Automate your workflows with AI. Describe your workflows step by step in plain language.",
+    "category": "Productivity",
+    "tags": [
+      "New",
+      "Premium",
+      "New"
+    ]
+  },
+  {
+    "name": "Deepgram",
+    "url": "https://deepgram.com/",
+    "description": "Real-time speech recognition and understanding with advanced AI.",
+    "category": "Analytics",
+    "tags": [
+      "Premium"
+    ]
+  },
+  {
+    "name": "AI Story Generator",
+    "url": "https://www.aistorygenerator.org",
+    "description": "Free AI-powered story generator that writes creative short stories for you on any topic.",
+    "category": "Developer Tools",
+    "tags": [
+      "Free"
+    ]
+  },
+  {
+    "name": "Electron-BitNet",
+    "url": "https://github.com/grctest/Electron-BitNet",
+    "description": "UI for running Microsoft's BitNet via Electron, React & Astro. #opensource",
+    "category": "Sales",
+    "tags": [
+      "Premium",
+      "Free",
+      "Popular"
+    ]
+  },
+  {
+    "name": "KLING AI",
+    "url": "https://klingai.com/",
+    "description": "Tools for creating imaginative images and videos.",
+    "category": "Video",
+    "tags": [
+      "Free",
+      "Free"
+    ]
+  },
+  {
+    "name": "MetaGPT",
+    "url": "https://github.com/geekan/MetaGPT",
+    "description": "The Multi-Agent Framework: Given one line Requirement, return PRD, Design, Tasks, Repo",
+    "category": "Analytics",
+    "tags": [
+      "Featured",
+      "Deal",
+      "Premium"
+    ]
+  },
+  {
+    "name": "LlamaIndex",
+    "url": "https://www.llamaindex.ai/",
+    "description": "A data framework for building LLM applications over external data.",
+    "category": "Website Builders",
+    "tags": [
+      "Premium",
+      "New"
+    ]
+  },
+  {
+    "name": "Text2Infographic",
+    "url": "https://text2infographic.com/",
+    "description": "AI infographic generator and editor.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Free",
+      "Popular"
+    ]
+  },
+  {
+    "name": "whisper.cpp",
+    "url": "https://github.com/ggerganov/whisper.cpp",
+    "description": "Port of OpenAI's Whisper model in C/C++. #opensource",
+    "category": "Developer Tools",
+    "tags": [
+      "Premium",
+      "Free"
+    ]
+  },
+  {
+    "name": "Morpher AI",
+    "url": "https://morpher.com/ai",
+    "description": "Morpher AI delivers real-time insights and analysis for any market.",
+    "category": "Content Creation",
+    "tags": [
+      "Premium"
+    ]
+  },
+  {
+    "name": "Trolly.ai",
+    "url": "https://trolly.ai/",
+    "description": "Trolly.ai can help you in creating professional SEO articles, 2x faster. This tool crafts content th",
+    "category": "Developer Tools",
+    "tags": [
+      "Featured",
+      "Free",
+      "Featured"
+    ]
+  },
+  {
+    "name": "ResumeDive",
+    "url": "https://resumedive.com",
+    "description": "A resume boosting service using AI",
+    "category": "Chatbots",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "Whisper API",
+    "url": "https://whisper-api.com",
+    "description": "Whisper API is a Transcription API Powered By OpenAI Whisper model. Get 5 free transcriptions daily ",
+    "category": "Marketing",
+    "tags": [
+      "Popular",
+      "New"
+    ]
+  },
+  {
+    "name": "Coqui",
+    "url": "https://coqui.ai/",
+    "description": "Generative AI for Voice.",
+    "category": "Email",
+    "tags": [
+      "Premium",
+      "Premium",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Cursor",
+    "url": "https://www.cursor.so/",
+    "description": "Cursor is the IDE of the future, built for pair-programming with Powerful AI.",
+    "category": "Feedback Tools",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "GPT for iPhone",
+    "url": "https://apps.apple.com/app/apple-store/id1669558411?pt=94765902&ct=awesomegenerativeai&mt=8",
+    "description": "An AI-powered assistant that can write essays on your iPhone.",
+    "category": "Content Creation",
+    "tags": [
+      "Deal"
+    ]
+  },
+  {
+    "name": "Jan",
+    "url": "https://jan.ai/",
+    "description": "Run LLMs like Mistral or Llama2 locally and offline on your computer, or connect to remote AI APIs. ",
+    "category": "No Code",
+    "tags": [
+      "Deal",
+      "New",
+      "New"
+    ]
+  },
+  {
+    "name": "OpenArt",
+    "url": "https://openart.ai/",
+    "description": "Search 10M+ of prompts, and generate AI art via Stable Diffusion, DALL\u00b7E 2.",
+    "category": "Customer Support",
+    "tags": [
+      "Popular",
+      "Popular",
+      "New"
+    ]
+  },
+  {
+    "name": "Matter AI",
+    "url": "https://matterai.dev",
+    "description": "Open Source AI Code Reviewer to help engineering teams release code with confidence.",
+    "category": "Marketing",
+    "tags": [
+      "New",
+      "Deal",
+      "New"
+    ]
+  },
+  {
+    "name": "TmuxAI",
+    "url": "https://tmuxai.dev/",
+    "description": "AI-powered, non-intrusive terminal assistant.",
+    "category": "Chatbots",
+    "tags": [
+      "Premium",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Build a Large Language Model (From Scratch)",
+    "url": "https://www.manning.com/books/build-a-large-language-model-from-scratch",
+    "description": "A guide to building your own working LLM, by Sebastian Raschka.",
+    "category": "Content Creation",
+    "tags": [
+      "Free",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Codeflash",
+    "url": "https://www.codeflash.ai/",
+    "description": "Ship Blazing-Fast Python Code \u2014 Every Time.",
+    "category": "Email",
+    "tags": [
+      "Premium",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Colossyan",
+    "url": "https://www.colossyan.com/",
+    "description": "Learning & Development focused video creator. Use AI avatars to create educational videos in multipl",
+    "category": "iOS",
+    "tags": [
+      "Deal",
+      "Deal"
+    ]
+  },
+  {
+    "name": "RabbitHoles AI",
+    "url": "https://www.rabbitholes.ai/",
+    "description": "Chat with AI on an Infinite Canvas",
+    "category": "Building Products",
+    "tags": [
+      "Popular"
+    ]
+  },
+  {
+    "name": "Netwrck.com",
+    "url": "https://netwrck.com/",
+    "description": "Netwrck.com lets you chat with AI and create AI Characters.",
+    "category": "Artificial Intelligence",
+    "tags": [
+      "Free",
+      "Deal",
+      "Featured"
+    ]
+  },
+  {
+    "name": "Traycer",
+    "url": "https://traycer.ai",
+    "description": "Plan-First Coding Assistant in VS Code.",
+    "category": "Building Products",
+    "tags": [
+      "New",
+      "Deal",
+      "Popular"
+    ]
+  },
+  {
+    "name": "Loopin AI",
+    "url": "https://www.loopinhq.com/",
+    "description": "Loopin is a collaborative meeting workspace that not only enables you to record, transcribe & summar",
+    "category": "Video",
+    "tags": [
+      "Featured",
+      "Deal",
+      "Premium"
+    ]
+  },
+  {
+    "name": "Zed",
+    "url": "https://zed.dev/",
+    "description": "A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+    "category": "Blogging",
+    "tags": [
+      "Popular",
+      "New"
+    ]
+  },
+  {
+    "name": "Headlinesai.pro",
+    "url": "https://www.headlinesai.pro/",
+    "description": "This AI powered tool can help you in generating catchy and optimized headlines based on your content",
+    "category": "Sales",
+    "tags": [
+      "Free",
+      "Premium",
+      "New"
+    ]
+  }
+]
